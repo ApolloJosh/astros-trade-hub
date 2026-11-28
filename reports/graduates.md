@@ -1,4 +1,4 @@
-# Young graduates — 2026-11-27
+# Young graduates — 2026-11-28
 
 Former prospects past graduation, still inside the protection window.
 
@@ -75,7 +75,6 @@ _These get no protection. Any who were genuinely well-regarded belong in the `ma
 | Javier Sanoja | Marlins | 24 | 3B | 868 | 32th | 78.5 |
 | Josh Ekness | Marlins | 24 | P | 31 | 78th | 17.3 |
 | Angel Chivilli | Yankees | 24 | P | 107 | — | 2 |
-| José Fermin | Angels | 24 | P | 88 | 54th | 15.6 |
 | Ryan Johnson | Angels | 24 | P | 115 | 37th | 2 |
 | Ryan Waldschmidt | D-backs | 24 | CF | 284 | 34th | 42.3 |
 | Payton Tolle | Red Sox | 24 | P | 165 | 80th | 120 |
@@ -99,4 +98,5 @@ _These get no protection. Any who were genuinely well-regarded belong in the `ma
 | Victor Scott II | Cardinals | 25 | CF | 813 | 15th | 3.6 |
 | Victor Mesa Jr. | Rays | 25 | RF | 300 | 75th | 67 |
 | Adam Macko | Rangers | 25 | P | 31 | 52th | 3.6 |
+| Cody Freeman | Rangers | 25 | 3B | 218 | 6th | 6.2 |
 | _…174 more_ | | | | | | |
