@@ -1,4 +1,4 @@
-# Young graduates — 2026-11-29
+# Young graduates — 2026-12-01
 
 Former prospects past graduation, still inside the protection window.
 
@@ -33,7 +33,7 @@ Former prospects past graduation, still inside the protection window.
 | Jordan Beck | Rockies | 25 | 952 | 21th | #81 top-100 | 2 | 3.9 | +1.9 |
 | Brady House | Nationals | 23 | 629 | 80th | #48 top-100 | 34.9 | 35.6 | +0.7 |
 
-## Young graduates with NO pedigree on file (233)
+## Young graduates with NO pedigree on file (234)
 
 _These get no protection. Any who were genuinely well-regarded belong in the `manual` block of `data-sources/pedigree.json` — auto-capture only sees players still on a list, so anyone who graduated before tracking began has to be added by hand._
 
@@ -58,7 +58,6 @@ _These get no protection. Any who were genuinely well-regarded belong in the `ma
 | Nacho Alvarez Jr. | Angels | 23 | SS | 240 | — | 17.1 |
 | Jose Fernandez | D-backs | 23 | DH | 222 | 37th | 3.9 |
 | Hao-Yu Lee | Tigers | 23 | 2B | 364 | 63th | 59.1 |
-| Daylen Lile | Nationals | 23 | LF | 1006 | 66th | 32.3 |
 | Carson Benge | Mets | 23 | RF | 654 | 66th | 63.3 |
 | Max Muncy | Athletics | 24 | 3B | 504 | 61th | 14.6 |
 | Jacob Gonzalez | Pirates | 24 | SS | 227 | 48th | 21.2 |
@@ -67,8 +66,8 @@ _These get no protection. Any who were genuinely well-regarded belong in the `ma
 | Drew Cavanaugh | Giants | 24 | C | 166 | 26th | 30.4 |
 | Thomas Saggese | Cardinals | 24 | SS | 527 | 72th | 25.2 |
 | Alejandro Osuna | Rangers | 24 | LF | 409 | 23th | 11.2 |
-| Brett Bateman | Blue Jays | 24 | CF | 181 | 23th | 112.6 |
 | Charles McAdoo | Blue Jays | 24 | 2B | 106 | 28th | 36.5 |
+| Brett Bateman | Blue Jays | 24 | CF | 181 | 23th | 112.6 |
 | Jonatan Clase | Blue Jays | 24 | LF | 203 | 15th | 16.3 |
 | Yohendrick Piñango | Blue Jays | 24 | LF | 180 | 72th | 23.2 |
 | Grant Taylor | White Sox | 24 | P | 121 | 68th | 83.9 |
@@ -86,6 +85,7 @@ _These get no protection. Any who were genuinely well-regarded belong in the `ma
 | Brice Matthews | Astros | 24 | CF | 280 | 36th | 2 |
 | Edgardo Henriquez | Dodgers | 24 | P | 82 | 93th | 59.6 |
 | Abimelec Ortiz | Nationals | 24 | 1B | 136 | 53th | 3.2 |
+| Daylen Lile | Nationals | 24 | LF | 1006 | 66th | 32.2 |
 | Darell Hernaiz | Athletics | 25 | SS | 489 | 11th | 5.5 |
 | Grant McCray | Mariners | 25 | CF | 247 | 44th | 4.4 |
 | Troy Taylor | Mariners | 25 | P | 29 | — | 2 |
@@ -99,4 +99,4 @@ _These get no protection. Any who were genuinely well-regarded belong in the `ma
 | Victor Mesa Jr. | Rays | 25 | RF | 300 | 75th | 67 |
 | Adam Macko | Rangers | 25 | P | 31 | 52th | 3.6 |
 | Cody Freeman | Rangers | 25 | 3B | 218 | 6th | 6.2 |
-| _…173 more_ | | | | | | |
+| _…174 more_ | | | | | | |
