@@ -1,17 +1,17 @@
 {
- "updated": "2026-12-01T00:01:40.970Z",
- "tradesAnalyzed": 86,
- "tradesTotal": 86,
- "marketTemp": 1.975,
+ "updated": "2026-12-02T08:44:28.737Z",
+ "tradesAnalyzed": 93,
+ "tradesTotal": 93,
+ "marketTemp": 1.98,
  "hotStove": {
-  "score": 0.9,
-  "label": "Cold",
-  "recentTrades": 8,
-  "recentValue": 75.8,
-  "weightedTrades": 0.9,
+  "score": 5.3,
+  "label": "Simmering",
+  "recentTrades": 13,
+  "recentValue": 51.1,
+  "weightedTrades": 5.5,
   "last24h": 0,
-  "last72h": 0,
-  "hoursSinceLast": 96,
+  "last72h": 7,
+  "hoursSinceLast": 32.7,
   "halfLifeDays": 3,
   "windowDays": 14
  }
