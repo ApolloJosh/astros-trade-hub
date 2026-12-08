@@ -66,13 +66,13 @@ _These get no protection. Any who were genuinely well-regarded belong in the `ma
 | Drew Cavanaugh | Giants | 24 | C | 166 | 26th | 30.4 |
 | Thomas Saggese | Cardinals | 24 | SS | 527 | 72th | 25.2 |
 | Alejandro Osuna | Rangers | 24 | LF | 409 | 23th | 11.2 |
-| Charles McAdoo | Blue Jays | 24 | 2B | 106 | 28th | 36.5 |
 | Brett Bateman | Blue Jays | 24 | CF | 181 | 23th | 112.6 |
+| Charles McAdoo | Blue Jays | 24 | 2B | 106 | 28th | 36.5 |
 | Jonatan Clase | Blue Jays | 24 | LF | 203 | 15th | 16.3 |
 | Yohendrick Piñango | Blue Jays | 24 | LF | 180 | 72th | 23.2 |
 | Grant Taylor | White Sox | 24 | P | 121 | 68th | 83.9 |
-| Josh Ekness | Marlins | 24 | P | 31 | 78th | 17.3 |
 | Javier Sanoja | Marlins | 24 | 3B | 868 | 32th | 78.5 |
+| Josh Ekness | Marlins | 24 | P | 31 | 78th | 17.3 |
 | Angel Chivilli | Yankees | 24 | P | 107 | — | 2 |
 | Ryan Johnson | Angels | 24 | P | 115 | 37th | 2 |
 | Ryan Waldschmidt | D-backs | 24 | CF | 284 | 34th | 42.3 |
