@@ -1,4 +1,4 @@
-# Young graduates — 2026-12-11
+# Young graduates — 2026-12-12
 
 Former prospects past graduation, still inside the protection window.
 
@@ -7,12 +7,12 @@ Former prospects past graduation, still inside the protection window.
 | Player | Team | Age | Sample | Statcast | Pedigree | Was | Now | +/- |
 |---|---|---:|---:|---:|---|---:|---:|---:|
 | Colt Emerson | Mariners | 21 | 241 | 22th | #20 top-100 | -5.8 | 31.5 | +37.3 |
-| Marcelo Mayer | Giants | 23 | 381 | 27th | #12 top-100 | 2 | 35.9 | +33.9 |
 | Jasson Domínguez | Yankees | 23 | 751 | 45th | #21 top-100 | -3 | 28 | +31 |
 | Rhett Lowder | Reds | 24 | 164 | 23th | #34 top-100 | -9.2 | 21 | +30.2 |
 | Carson Williams | Rays | 23 | 146 | 13th | #9 top-100 | 4.2 | 32.9 | +28.7 |
 | Moisés Ballesteros | Angels | 23 | 418 | 62th | #69 top-100 | 3.3 | 30.1 | +26.8 |
 | Evan Carter | Rangers | 24 | 912 | 32th | #5 top-100 | -8 | 14.9 | +22.9 |
+| Marcelo Mayer | Giants | 24 | 381 | 27th | #12 top-100 | 2 | 24.5 | +22.5 |
 | Roman Anthony | Red Sox | 22 | 545 | 85th | #2 top-100 | 40.7 | 62 | +21.3 |
 | Dylan Crews | Nationals | 24 | 897 | 74th | #4 top-100 | 2 | 21.4 | +19.4 |
 | Braden Montgomery | White Sox | 23 | 365 | 57th | #55 top-100 | 9.4 | 28.3 | +18.9 |
@@ -66,8 +66,8 @@ _These get no protection. Any who were genuinely well-regarded belong in the `ma
 | Drew Cavanaugh | Giants | 24 | C | 166 | 26th | 30.4 |
 | Thomas Saggese | Cardinals | 24 | SS | 527 | 72th | 25.2 |
 | Alejandro Osuna | Rangers | 24 | LF | 409 | 23th | 11.2 |
-| Brett Bateman | Blue Jays | 24 | CF | 181 | 23th | 112.6 |
 | Charles McAdoo | Blue Jays | 24 | 2B | 106 | 28th | 36.5 |
+| Brett Bateman | Blue Jays | 24 | CF | 181 | 23th | 112.6 |
 | Jonatan Clase | Blue Jays | 24 | LF | 203 | 15th | 16.3 |
 | Yohendrick Piñango | Blue Jays | 24 | LF | 180 | 72th | 23.2 |
 | Grant Taylor | White Sox | 24 | P | 121 | 68th | 83.9 |
@@ -81,7 +81,6 @@ _These get no protection. Any who were genuinely well-regarded belong in the `ma
 | Petey Halpin | Guardians | 24 | CF | 203 | 31th | 10.8 |
 | Cole Carrigg | Rockies | 24 | CF | 372 | 55th | 101 |
 | Kyle Karros | Rockies | 24 | 3B | 631 | 70th | 65.3 |
-| Zac Veen | Rockies | 24 | LF | 116 | 34th | 27.3 |
 | Brice Matthews | Astros | 24 | CF | 280 | 36th | 2 |
 | Edgardo Henriquez | Dodgers | 24 | P | 82 | 93th | 59.6 |
 | Abimelec Ortiz | Nationals | 24 | 1B | 136 | 53th | 3.2 |
@@ -99,4 +98,5 @@ _These get no protection. Any who were genuinely well-regarded belong in the `ma
 | Adam Macko | Rangers | 25 | P | 31 | 52th | 3.6 |
 | Cody Freeman | Rangers | 25 | 3B | 218 | 6th | 6.2 |
 | Mason Fluharty | Blue Jays | 25 | P | 115 | 80th | 28.7 |
+| Andrew Morris | Twins | 25 | P | 74 | 65th | 22.5 |
 | _…170 more_ | | | | | | |

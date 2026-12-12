@@ -1,9 +1,9 @@
-# Model tuning report — 2026-12-11
+# Model tuning report — 2026-12-12
 
 - Trades analyzed: 93 of 93 (fully valued)
 - Median balance: 1.98 (1.0 = model matches market)
 - Star-side median: 1.9782608695652175 · Prospect-package median: 1.393339395600289
-- Hot Stove: 0.6/10 (Cold) — 7 trades, 25.9 value pts in last 14d
+- Hot Stove: 0.5/10 (Cold) — 7 trades, 25.9 value pts in last 14d
 
 ## Suggestions
 - Market trades landing 98% lopsided by our values — consider LOWERING sv.tv.prospectAnchors or RAISING sv.tv.wSur (buyers' MLB pieces may be undervalued).
