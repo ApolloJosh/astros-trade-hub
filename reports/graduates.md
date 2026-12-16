@@ -1,4 +1,4 @@
-# Young graduates — 2026-12-15
+# Young graduates — 2026-12-16
 
 Former prospects past graduation, still inside the protection window.
 
@@ -33,7 +33,7 @@ Former prospects past graduation, still inside the protection window.
 | Jordan Beck | Rockies | 25 | 952 | 21th | #81 top-100 | 2 | 3.9 | +1.9 |
 | Brady House | Nationals | 23 | 629 | 80th | #48 top-100 | 34.9 | 35.6 | +0.7 |
 
-## Young graduates with NO pedigree on file (229)
+## Young graduates with NO pedigree on file (228)
 
 _These get no protection. Any who were genuinely well-regarded belong in the `manual` block of `data-sources/pedigree.json` — auto-capture only sees players still on a list, so anyone who graduated before tracking began has to be added by hand._
 
@@ -99,4 +99,4 @@ _These get no protection. Any who were genuinely well-regarded belong in the `ma
 | Cody Freeman | Rangers | 25 | 3B | 218 | 6th | 6.2 |
 | Mason Fluharty | Blue Jays | 25 | P | 115 | 80th | 28.7 |
 | Andrew Morris | Twins | 25 | P | 74 | 65th | 22.5 |
-| _…169 more_ | | | | | | |
+| _…168 more_ | | | | | | |
