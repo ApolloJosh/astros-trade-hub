@@ -1,4 +1,4 @@
-# Young graduates — 2026-12-16
+# Young graduates — 2026-12-17
 
 Former prospects past graduation, still inside the protection window.
 
@@ -33,7 +33,7 @@ Former prospects past graduation, still inside the protection window.
 | Jordan Beck | Rockies | 25 | 952 | 21th | #81 top-100 | 2 | 3.9 | +1.9 |
 | Brady House | Nationals | 23 | 629 | 80th | #48 top-100 | 34.9 | 35.6 | +0.7 |
 
-## Young graduates with NO pedigree on file (228)
+## Young graduates with NO pedigree on file (227)
 
 _These get no protection. Any who were genuinely well-regarded belong in the `manual` block of `data-sources/pedigree.json` — auto-capture only sees players still on a list, so anyone who graduated before tracking began has to be added by hand._
 
@@ -66,8 +66,8 @@ _These get no protection. Any who were genuinely well-regarded belong in the `ma
 | Drew Cavanaugh | Giants | 24 | C | 166 | 26th | 30.4 |
 | Thomas Saggese | Cardinals | 24 | SS | 527 | 72th | 25.2 |
 | Alejandro Osuna | Rangers | 24 | LF | 409 | 23th | 11.2 |
-| Charles McAdoo | Blue Jays | 24 | 2B | 106 | 28th | 36.5 |
 | Brett Bateman | Blue Jays | 24 | CF | 181 | 23th | 112.6 |
+| Charles McAdoo | Blue Jays | 24 | 2B | 106 | 28th | 36.5 |
 | Jonatan Clase | Blue Jays | 24 | LF | 203 | 15th | 16.3 |
 | Yohendrick Piñango | Blue Jays | 24 | LF | 180 | 72th | 23.2 |
 | Grant Taylor | White Sox | 24 | P | 121 | 68th | 83.9 |
@@ -99,4 +99,4 @@ _These get no protection. Any who were genuinely well-regarded belong in the `ma
 | Cody Freeman | Rangers | 25 | 3B | 218 | 6th | 6.2 |
 | Mason Fluharty | Blue Jays | 25 | P | 115 | 80th | 28.7 |
 | Andrew Morris | Twins | 25 | P | 74 | 65th | 22.5 |
-| _…168 more_ | | | | | | |
+| _…167 more_ | | | | | | |
