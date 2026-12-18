@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T17:11:48.439Z",
+ "updated": "2026-12-18T16:42:34.518Z",
  "tradesAnalyzed": 94,
  "tradesTotal": 94,
  "marketTemp": 1.98,
@@ -11,7 +11,7 @@
   "weightedTrades": 0.2,
   "last24h": 0,
   "last72h": 0,
-  "hoursSinceLast": 161.2,
+  "hoursSinceLast": 184.7,
   "halfLifeDays": 3,
   "windowDays": 14
  }
