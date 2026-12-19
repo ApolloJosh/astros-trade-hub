@@ -1,4 +1,4 @@
-# Young graduates — 2026-12-18
+# Young graduates — 2026-12-19
 
 Former prospects past graduation, still inside the protection window.
 
@@ -50,7 +50,6 @@ _These get no protection. Any who were genuinely well-regarded belong in the `ma
 | Henry Bolte | Athletics | 23 | CF | 473 | 73th | 88.2 |
 | Tommy White | Athletics | 23 | 1B | 195 | 38th | 3.3 |
 | Bradgley Rodriguez | Padres | 23 | P | 82 | 89th | 74.7 |
-| Blaze Jordan | Cardinals | 23 | 3B | 199 | 71th | 16.9 |
 | Cam Cauley | Rangers | 23 | CF | 65 | 12th | 19.5 |
 | Kaelen Culpepper | Twins | 23 | SS | 128 | 30th | 56.8 |
 | Sam Antonacci | White Sox | 23 | LF | 557 | 50th | 65.3 |
@@ -64,6 +63,7 @@ _These get no protection. Any who were genuinely well-regarded belong in the `ma
 | Nick Yorke | Pirates | 24 | 3B | 231 | 46th | 6.9 |
 | Anthony Molina | Giants | 24 | P | 128 | 64th | 11.8 |
 | Drew Cavanaugh | Giants | 24 | C | 166 | 26th | 30.4 |
+| Blaze Jordan | Cardinals | 24 | 3B | 199 | 71th | 17.1 |
 | Thomas Saggese | Cardinals | 24 | SS | 527 | 72th | 25.2 |
 | Alejandro Osuna | Rangers | 24 | LF | 409 | 23th | 11.2 |
 | Brett Bateman | Blue Jays | 24 | CF | 181 | 23th | 112.6 |
