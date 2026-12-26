@@ -1,4 +1,4 @@
-# Young graduates — 2026-12-25
+# Young graduates — 2026-12-26
 
 Former prospects past graduation, still inside the protection window.
 
