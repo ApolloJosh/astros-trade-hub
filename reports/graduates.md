@@ -1,4 +1,4 @@
-# Young graduates — 2026-12-26
+# Young graduates — 2026-12-27
 
 Former prospects past graduation, still inside the protection window.
 
@@ -53,7 +53,6 @@ _These get no protection. Any who were genuinely well-regarded belong in the `ma
 | Cam Cauley | Rangers | 23 | CF | 65 | 12th | 19.5 |
 | Kaelen Culpepper | Twins | 23 | SS | 128 | 30th | 56.8 |
 | Sam Antonacci | White Sox | 23 | LF | 557 | 50th | 65.3 |
-| Joe Mack | Marlins | 23 | C | 330 | 55th | 46.8 |
 | Nacho Alvarez Jr. | Angels | 23 | SS | 240 | — | 17.1 |
 | Jose Fernandez | D-backs | 23 | DH | 222 | 37th | 3.9 |
 | Hao-Yu Lee | Tigers | 23 | 2B | 364 | 63th | 59.1 |
@@ -72,6 +71,7 @@ _These get no protection. Any who were genuinely well-regarded belong in the `ma
 | Yohendrick Piñango | Blue Jays | 24 | LF | 180 | 72th | 23.2 |
 | Grant Taylor | White Sox | 24 | P | 121 | 68th | 83.9 |
 | Javier Sanoja | Marlins | 24 | 3B | 868 | 32th | 78.5 |
+| Joe Mack | Marlins | 24 | C | 330 | 55th | 46.4 |
 | Josh Ekness | Marlins | 24 | P | 31 | 78th | 17.3 |
 | Angel Chivilli | Yankees | 24 | P | 107 | — | 2 |
 | Ryan Johnson | Angels | 24 | P | 115 | 37th | 2 |
