@@ -1,4 +1,4 @@
-# Young graduates — 2026-12-27
+# Young graduates — 2026-12-28
 
 Former prospects past graduation, still inside the protection window.
 
@@ -70,8 +70,8 @@ _These get no protection. Any who were genuinely well-regarded belong in the `ma
 | Jonatan Clase | Blue Jays | 24 | LF | 203 | 15th | 16.3 |
 | Yohendrick Piñango | Blue Jays | 24 | LF | 180 | 72th | 23.2 |
 | Grant Taylor | White Sox | 24 | P | 121 | 68th | 83.9 |
-| Javier Sanoja | Marlins | 24 | 3B | 868 | 32th | 78.5 |
 | Joe Mack | Marlins | 24 | C | 330 | 55th | 46.4 |
+| Javier Sanoja | Marlins | 24 | 3B | 868 | 32th | 78.5 |
 | Josh Ekness | Marlins | 24 | P | 31 | 78th | 17.3 |
 | Angel Chivilli | Yankees | 24 | P | 107 | — | 2 |
 | Ryan Johnson | Angels | 24 | P | 115 | 37th | 2 |
