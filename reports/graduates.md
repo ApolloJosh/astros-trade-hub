@@ -1,4 +1,4 @@
-# Young graduates — 2026-12-29
+# Young graduates — 2026-12-30
 
 Former prospects past graduation, still inside the protection window.
 
@@ -70,8 +70,8 @@ _These get no protection. Any who were genuinely well-regarded belong in the `ma
 | Yohendrick Piñango | Blue Jays | 24 | LF | 180 | 72th | 23.2 |
 | Kaelen Culpepper | Twins | 24 | SS | 128 | 30th | 56.3 |
 | Grant Taylor | White Sox | 24 | P | 121 | 68th | 83.9 |
-| Javier Sanoja | Marlins | 24 | 3B | 868 | 32th | 78.5 |
 | Joe Mack | Marlins | 24 | C | 330 | 55th | 46.4 |
+| Javier Sanoja | Marlins | 24 | 3B | 868 | 32th | 78.5 |
 | Josh Ekness | Marlins | 24 | P | 31 | 78th | 17.3 |
 | Angel Chivilli | Yankees | 24 | P | 107 | — | 2 |
 | Ryan Johnson | Angels | 24 | P | 115 | 37th | 2 |
@@ -95,8 +95,8 @@ _These get no protection. Any who were genuinely well-regarded belong in the `ma
 | Luis Gastelum | Cardinals | 25 | P | 37 | 52th | 13.6 |
 | Victor Scott II | Cardinals | 25 | CF | 813 | 15th | 3.6 |
 | Victor Mesa Jr. | Rays | 25 | RF | 300 | 75th | 67 |
-| Adam Macko | Rangers | 25 | P | 31 | 52th | 3.6 |
 | Cody Freeman | Rangers | 25 | 3B | 218 | 6th | 6.2 |
 | Mason Fluharty | Blue Jays | 25 | P | 115 | 80th | 28.7 |
 | Andrew Morris | Twins | 25 | P | 74 | 65th | 22.5 |
+| Colby Thomas | Phillies | 25 | RF | 253 | 43th | 4.4 |
 | _…167 more_ | | | | | | |
