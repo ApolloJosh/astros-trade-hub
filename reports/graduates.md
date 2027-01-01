@@ -1,18 +1,18 @@
-# Young graduates — 2026-12-31
+# Young graduates — 2027-01-01
 
 Former prospects past graduation, still inside the protection window.
 
-## Lifted by the pedigree floor (26)
+## Lifted by the pedigree floor (25)
 
 | Player | Team | Age | Sample | Statcast | Pedigree | Was | Now | +/- |
 |---|---|---:|---:|---:|---|---:|---:|---:|
-| Colt Emerson | Mariners | 21 | 241 | 22th | #20 top-100 | -5.8 | 31.5 | +37.3 |
+| Colt Emerson | Mariners | 21 | 241 | 22th | #20 top-100 | -6.7 | 31.5 | +38.2 |
 | Jasson Domínguez | Yankees | 23 | 751 | 45th | #21 top-100 | -3 | 28 | +31 |
 | Rhett Lowder | Reds | 24 | 164 | 23th | #34 top-100 | -9.2 | 21 | +30.2 |
 | Carson Williams | Rays | 23 | 146 | 13th | #9 top-100 | 4.2 | 32.9 | +28.7 |
-| Moisés Ballesteros | Angels | 23 | 418 | 62th | #69 top-100 | 3.3 | 30.1 | +26.8 |
+| Moisés Ballesteros | Cubs | 23 | 418 | 62th | #69 top-100 | 3.3 | 30.1 | +26.8 |
 | Evan Carter | Rangers | 24 | 912 | 32th | #5 top-100 | -8 | 14.9 | +22.9 |
-| Marcelo Mayer | Giants | 24 | 381 | 27th | #12 top-100 | 2 | 24.5 | +22.5 |
+| Marcelo Mayer | Red Sox | 24 | 381 | 27th | #12 top-100 | 2 | 24.5 | +22.5 |
 | Roman Anthony | Red Sox | 22 | 545 | 85th | #2 top-100 | 40.7 | 62 | +21.3 |
 | Dylan Crews | Nationals | 24 | 897 | 74th | #4 top-100 | 2 | 21.4 | +19.4 |
 | Braden Montgomery | White Sox | 23 | 365 | 57th | #55 top-100 | 9.4 | 28.3 | +18.9 |
@@ -24,7 +24,6 @@ Former prospects past graduation, still inside the protection window.
 | Luisangel Acuña | White Sox | 24 | 457 | 33th | #66 top-100 | 4.8 | 18.6 | +13.8 |
 | Tommy Troy | D-backs | 24 | 143 | 43th | #74 top-100 | 6.2 | 17.5 | +11.3 |
 | Samuel Basallo | Orioles | 22 | 517 | 79th | #13 top-100 | 41.9 | 51.1 | +9.2 |
-| Kristian Campbell | Red Sox | 24 | 263 | — | #7 top-100 | 27.8 | 36.9 | +9.1 |
 | Connor Phillips | Reds | 25 | 76 | 29th | #70 top-100 | 3.6 | 9.8 | +6.2 |
 | Roki Sasaki | Dodgers | 25 | 159 | 46th | #1 top-100 | 16.2 | 22.3 | +6.1 |
 | Kevin Alcántara | Cubs | 24 | 50 | 37th | #65 top-100 | 13.5 | 19.3 | +5.8 |
@@ -33,7 +32,7 @@ Former prospects past graduation, still inside the protection window.
 | Jordan Beck | Rockies | 25 | 952 | 21th | #81 top-100 | 2 | 3.9 | +1.9 |
 | Brady House | Nationals | 23 | 629 | 80th | #48 top-100 | 34.9 | 35.6 | +0.7 |
 
-## Young graduates with NO pedigree on file (227)
+## Young graduates with NO pedigree on file (244)
 
 _These get no protection. Any who were genuinely well-regarded belong in the `manual` block of `data-sources/pedigree.json` — auto-capture only sees players still on a list, so anyone who graduated before tracking began has to be added by hand._
 
@@ -52,51 +51,51 @@ _These get no protection. Any who were genuinely well-regarded belong in the `ma
 | Bradgley Rodriguez | Padres | 23 | P | 82 | 89th | 74.7 |
 | Cam Cauley | Rangers | 23 | CF | 65 | 12th | 19.5 |
 | Sam Antonacci | White Sox | 23 | LF | 557 | 50th | 65.3 |
-| Nacho Alvarez Jr. | Angels | 23 | SS | 240 | — | 17.1 |
 | Jose Fernandez | D-backs | 23 | DH | 222 | 37th | 3.9 |
 | Hao-Yu Lee | Tigers | 23 | 2B | 364 | 63th | 59.1 |
 | Carson Benge | Mets | 23 | RF | 654 | 66th | 63.3 |
 | Max Muncy | Athletics | 24 | 3B | 504 | 61th | 14.6 |
-| Jacob Gonzalez | Pirates | 24 | SS | 227 | 48th | 21.2 |
+| Jacob Gonzalez | White Sox | 24 | 1B | 227 | 48th | 3.8 |
 | Nick Yorke | Pirates | 24 | 3B | 231 | 46th | 6.9 |
-| Anthony Molina | Giants | 24 | P | 128 | 64th | 11.8 |
 | Drew Cavanaugh | Giants | 24 | C | 166 | 26th | 30.4 |
+| Anthony Molina | Braves | 24 | P | 128 | 64th | 11.8 |
 | Blaze Jordan | Cardinals | 24 | 3B | 199 | 71th | 17.1 |
 | Thomas Saggese | Cardinals | 24 | SS | 527 | 72th | 25.2 |
 | Alejandro Osuna | Rangers | 24 | LF | 409 | 23th | 11.2 |
 | Brett Bateman | Blue Jays | 24 | CF | 181 | 23th | 112.6 |
+| Jonatan Clase | Blue Jays | 24 | LF | 203 | 15th | 8.4 |
 | Charles McAdoo | Blue Jays | 24 | 2B | 106 | 28th | 36.5 |
-| Jonatan Clase | Blue Jays | 24 | LF | 203 | 15th | 16.3 |
 | Yohendrick Piñango | Blue Jays | 24 | LF | 180 | 72th | 23.2 |
 | Kaelen Culpepper | Twins | 24 | SS | 128 | 30th | 56.3 |
 | Grant Taylor | White Sox | 24 | P | 121 | 68th | 83.9 |
-| Javier Sanoja | Marlins | 24 | 3B | 868 | 32th | 78.5 |
-| Joe Mack | Marlins | 24 | C | 330 | 55th | 46.4 |
 | Josh Ekness | Marlins | 24 | P | 31 | 78th | 17.3 |
+| Joe Mack | Marlins | 24 | C | 330 | 55th | 46.4 |
+| Javier Sanoja | Marlins | 24 | 3B | 868 | 32th | 78.5 |
 | Angel Chivilli | Yankees | 24 | P | 107 | — | 2 |
+| Luis Matos | Brewers | 24 | RF | 614 | 2th | 4 |
 | Ryan Johnson | Angels | 24 | P | 115 | 37th | 2 |
 | Ryan Waldschmidt | D-backs | 24 | CF | 284 | 34th | 42.3 |
 | Payton Tolle | Red Sox | 24 | P | 165 | 80th | 120 |
-| Angel Martínez | Guardians | 24 | LF | 1069 | 49th | 11.3 |
 | Petey Halpin | Guardians | 24 | CF | 203 | 31th | 10.8 |
+| Angel Martínez | Guardians | 24 | LF | 1069 | 49th | 11.3 |
 | Cole Carrigg | Rockies | 24 | CF | 372 | 55th | 101 |
 | Kyle Karros | Rockies | 24 | 3B | 631 | 70th | 65.3 |
 | Brice Matthews | Astros | 24 | CF | 280 | 36th | 2 |
 | Edgardo Henriquez | Dodgers | 24 | P | 82 | 93th | 59.6 |
-| Abimelec Ortiz | Nationals | 24 | 1B | 136 | 53th | 3.2 |
 | Daylen Lile | Nationals | 24 | LF | 1006 | 66th | 32.2 |
+| Abimelec Ortiz | Nationals | 24 | 1B | 136 | 53th | 3.2 |
+| Joey Estes | Athletics | 25 | P | 156 | — | 2 |
 | Darell Hernaiz | Athletics | 25 | SS | 489 | 11th | 5.5 |
+| Colby Thomas | Athletics | 25 | RF | 253 | 43th | 4.4 |
 | Troy Taylor | Mariners | 25 | P | 29 | — | 2 |
-| Daniel Susac | Giants | 25 | C | 161 | 35th | 26.9 |
-| Hayden Birdsong | Giants | 25 | P | 138 | — | 2 |
+| Victor Bericoto | Giants | 25 | LF | 116 | 83th | 10 |
 | Jonah Cox | Giants | 25 | CF | 169 | 33th | 36.3 |
-| Everson Pereira | Cardinals | 25 | RF | 287 | 65th | 2 |
+| Daniel Susac | Giants | 25 | C | 161 | 35th | 19.5 |
 | Jimmy Crooks | Cardinals | 25 | C | 195 | 76th | 7.7 |
 | Luis Gastelum | Cardinals | 25 | P | 37 | 52th | 13.6 |
+| Everson Pereira | White Sox | 25 | RF | 287 | 65th | 2 |
 | Victor Scott II | Cardinals | 25 | CF | 813 | 15th | 3.6 |
 | Victor Mesa Jr. | Rays | 25 | RF | 300 | 75th | 67 |
 | Cody Freeman | Rangers | 25 | 3B | 218 | 6th | 6.2 |
 | Mason Fluharty | Blue Jays | 25 | P | 115 | 80th | 28.7 |
-| Andrew Morris | Twins | 25 | P | 74 | 65th | 22.5 |
-| Colby Thomas | Phillies | 25 | RF | 253 | 43th | 4.4 |
-| _…167 more_ | | | | | | |
+| _…184 more_ | | | | | | |
