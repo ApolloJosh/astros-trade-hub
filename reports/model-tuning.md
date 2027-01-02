@@ -1,4 +1,4 @@
-# Model tuning report — 2027-01-01
+# Model tuning report — 2027-01-02
 
 - Trades analyzed: 94 of 94 (fully valued)
 - Median balance: 2.01 (1.0 = model matches market)
